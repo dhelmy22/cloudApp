@@ -8,5 +8,19 @@
 <body>
     <h1>Hello from the Cloud</h1>
     <p>I deployed my first cloud application</p>
+
+    <button onclick="sayHello()">Click Me</button>
+
+<p id="message"></p>   
+
+
+
+    <script>
+        function sayHello() {
+            document.getElementById("message").innerHTML = "You just ran Javascript in a cloud-hosted website";
+        }
+    </script>
+
+
 </body>
 </html>
